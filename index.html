@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ANTEIKU — японский ресторан премиального уровня</title>
+  <meta name="description" content="ANTEIKU — демонстрационный сайт японского ресторана: сезонная кухня, суши, горячие блюда и онлайн-бронирование стола.">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0c'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23d8c6a5' font-family='serif'%3EA%3C/text%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="style.css">
+    <script src="i18n.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <!-- 1. НАВИГАЦИЯ -->
+    <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="ANTEIKU — на главную">ANTEIKU</a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="#concept">Концепция</a></li>
+          <li><a href="#dishes">Блюда</a></li>
+          <li><a href="#gallery">Галерея</a></li>
+          <li><a href="#advantages">Преимущества</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+        <a class="btn btn--outline nav__cta" href="#booking">Забронировать</a>
+      </nav>
+
+      <div class="header__tools">
+        <button class="lang" id="lang-toggle" type="button" lang="en" aria-label="Switch to English">EN</button>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 2. ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img src="images/hero.jpg" width="1920" height="1080" fetchpriority="high"
+             alt="Подача японских блюд на тёмном столе">
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <p class="eyebrow">Японская кухня · 安定郷</p>
+        <h1 id="hero-title">ANTEIKU</h1>
+        <p class="hero__lead">Тишина, сезонные продукты и точность в каждой детали. Ужин, который хочется растянуть.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#booking">Забронировать стол</a>
+          <a class="btn btn--ghost" href="#dishes">Смотреть блюда</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#concept" aria-label="Прокрутить к следующему разделу"><span></span></a>
+    </section>
+
+    <!-- 3. О КОНЦЕПЦИИ -->
+    <section class="section concept" id="concept" aria-labelledby="concept-title">
+      <div class="container concept__grid">
+        <div class="concept__text" data-reveal>
+          <p class="eyebrow">О концепции</p>
+          <h2 id="concept-title">Минимум лишнего. Максимум вкуса.</h2>
+          <p>ANTEIKU вдохновлён японским принципом «ма» — ценностью пространства и паузы. Мы убираем всё, что отвлекает, и оставляем главное: продукт, технику и атмосферу.</p>
+          <p>Меню строится вокруг сезона. Рыба, овощи и специи меняются вместе с природой, поэтому каждый визит немного отличается от предыдущего.</p>
+          <ul class="concept__facts">
+            <li><strong>Сезонное меню</strong><span>обновляется вместе с продуктами</span></li>
+            <li><strong>Открытая кухня</strong><span>можно наблюдать за работой повара</span></li>
+            <li><strong>Камерный зал</strong><span>спокойная атмосфера без суеты</span></li>
+          </ul>
+        </div>
+        <figure class="concept__media media" data-reveal>
+          <img src="images/concept.jpg" width="900" height="1100" loading="lazy"
+               alt="Интерьер ресторана в тёмных тонах с тёплым светом">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. ПОПУЛЯРНЫЕ БЛЮДА -->
+    <section class="section dishes" id="dishes" aria-labelledby="dishes-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow">Меню</p>
+          <h2 id="dishes-title">Популярные блюда</h2>
+          <p class="section__lead">Выберите категорию или сразу добавьте понравившееся блюдо в заявку на бронирование.</p>
+        </header>
+
+        <div class="filters" role="group" aria-label="Фильтр блюд по категориям" data-reveal>
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" class="filter" data-filter="sushi" aria-pressed="false">Суши и сашими</button>
+          <button type="button" class="filter" data-filter="hot" aria-pressed="false">Горячее</button>
+          <button type="button" class="filter" data-filter="dessert" aria-pressed="false">Десерты</button>
+        </div>
+
+        <p class="visually-hidden" id="filter-status" role="status" aria-live="polite"></p>
+
+        <ul class="dishes__grid">
+          <li class="dish" data-category="sushi" data-reveal>
+            <figure class="media dish__media">
+              <img src="images/dish-1.jpg" width="800" height="600" loading="lazy" alt="Ассорти нигири на тёмной керамической тарелке">
+            </figure>
+            <div class="dish__body">
+              <span class="dish__tag">Суши</span>
+              <h3>Нигири-сет шефа</h3>
+              <p>Подборка нигири из свежей рыбы и морепродуктов дня. Состав зависит от поставки.</p>
+              <button type="button" class="btn btn--small" data-dish="Нигири-сет шефа">Добавить в бронь</button>
+            </div>
+          </li>
+
+          <li class="dish" data-category="sushi" data-reveal>
+            <figure class="media dish__media">
+              <img src="images/dish-2.jpg" width="800" height="600" loading="lazy" alt="Сашими из сезонной рыбы с редькой дайкон">
+            </figure>
+            <div class="dish__body">
+              <span class="dish__tag">Сашими</span>
+              <h3>Сашими сезона</h3>
+              <p>Тонкие ломтики рыбы с дайконом, васаби и соевым соусом. Чистый вкус без маскировки.</p>
+              <button type="button" class="btn btn--small" data-dish="Сашими сезона">Добавить в бронь</button>
+            </div>
+          </li>
+
+          <li class="dish" data-category="hot" data-reveal>
+            <figure class="media dish__media">
+              <img src="images/dish-3.jpg" width="800" height="600" loading="lazy" alt="Хрустящая темпура из креветок">
+            </figure>
+            <div class="dish__body">
+              <span class="dish__tag">Горячее</span>
+              <h3>Темпура из креветок</h3>
+              <p>Лёгкое хрустящее кляр-тесто, сочные креветки и соус для макания.</p>
+              <button type="button" class="btn btn--small" data-dish="Темпура из креветок">Добавить в бронь</button>
+            </div>
+          </li>
+
+          <li class="dish" data-category="hot" data-reveal>
+            <figure class="media dish__media">
+              <img src="images/dish-4.jpg" width="800" height="600" loading="lazy" alt="Запечённая рыба в мисо-глазури">
+            </figure>
+            <div class="dish__body">
+              <span class="dish__tag">Горячее</span>
+              <h3>Рыба в мисо-глазури</h3>
+              <p>Маринад из мисо, мирина и саке даёт мягкую сладость и глубокий аромат.</p>
+              <button type="button" class="btn btn--small" data-dish="Рыба в мисо-глазури">Добавить в бронь</button>
+            </div>
+          </li>
+
+          <li class="dish" data-category="dessert" data-reveal>
+            <figure class="media dish__media">
+              <img src="images/dish-5.jpg" width="800" height="600" loading="lazy" alt="Моти с начинкой на тёмной тарелке">
+            </figure>
+            <div class="dish__body">
+              <span class="dish__tag">Десерт</span>
+              <h3>Моти</h3>
+              <p>Нежное рисовое тесто с сезонной начинкой. Подаётся охлаждённым.</p>
+              <button type="button" class="btn btn--small" data-dish="Моти">Добавить в бронь</button>
+            </div>
+          </li>
+
+          <li class="dish" data-category="dessert" data-reveal>
+            <figure class="media dish__media">
+              <img src="images/dish-6.jpg" width="800" height="600" loading="lazy" alt="Десерт с чаем матча">
+            </figure>
+            <div class="dish__body">
+              <span class="dish__tag">Десерт</span>
+              <h3>Десерт с матчей</h3>
+              <p>Мягкая текстура и тонкая горчинка зелёного чая — спокойное завершение ужина.</p>
+              <button type="button" class="btn btn--small" data-dish="Десерт с матчей">Добавить в бронь</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. ГАЛЕРЕЯ -->
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow">Галерея</p>
+          <h2 id="gallery-title">Атмосфера и подача</h2>
+          <p class="section__lead">Нажмите на фото, чтобы увеличить. Листать можно стрелками на клавиатуре.</p>
+        </header>
+
+        <ul class="gallery__grid">
+          <li data-reveal><button type="button" class="gallery__item" aria-label="Открыть фото: Блюдо на тёмной посуде">
+            <img src="images/gallery-1.jpg" width="1000" height="1000" loading="lazy" alt="Блюдо на тёмной посуде"></button></li>
+          <li data-reveal><button type="button" class="gallery__item" aria-label="Открыть фото: Работа повара у стойки">
+            <img src="images/gallery-2.jpg" width="1000" height="1000" loading="lazy" alt="Работа повара у стойки"></button></li>
+          <li data-reveal><button type="button" class="gallery__item" aria-label="Открыть фото: Сервировка стола">
+            <img src="images/gallery-3.jpg" width="1000" height="1000" loading="lazy" alt="Сервировка стола"></button></li>
+          <li data-reveal><button type="button" class="gallery__item" aria-label="Открыть фото: Свежие ингредиенты">
+            <img src="images/gallery-4.jpg" width="1000" height="1000" loading="lazy" alt="Свежие ингредиенты"></button></li>
+          <li data-reveal><button type="button" class="gallery__item" aria-label="Открыть фото: Чайная церемония">
+            <img src="images/gallery-5.jpg" width="1000" height="1000" loading="lazy" alt="Чайная церемония"></button></li>
+          <li data-reveal><button type="button" class="gallery__item" aria-label="Открыть фото: Интерьер зала">
+            <img src="images/gallery-6.jpg" width="1000" height="1000" loading="lazy" alt="Интерьер зала"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Окно просмотра галереи -->
+    <dialog class="lightbox" id="lightbox" aria-label="Просмотр фотографии">
+      <button type="button" class="lightbox__btn lightbox__close" id="lb-close" aria-label="Закрыть">×</button>
+      <button type="button" class="lightbox__btn lightbox__prev" id="lb-prev" aria-label="Предыдущее фото">‹</button>
+      <figure class="lightbox__figure">
+        <img id="lb-img" src="" alt="">
+        <figcaption id="lb-caption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox__btn lightbox__next" id="lb-next" aria-label="Следующее фото">›</button>
+    </dialog>
+
+    <!-- 6. ПРЕИМУЩЕСТВА -->
+    <section class="section advantages" id="advantages" aria-labelledby="adv-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow">Преимущества</p>
+          <h2 id="adv-title">Почему выбирают ANTEIKU</h2>
+        </header>
+
+        <ul class="advantages__grid">
+          <li class="adv" data-reveal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-4 3-6 6-10z"/></svg>
+            <h3>Сезонные продукты</h3>
+            <p>Меню следует за временем года, а не за привычкой.</p>
+          </li>
+          <li class="adv" data-reveal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <h3>Неспешный ритм</h3>
+            <p>Подача выстроена так, чтобы вы не торопились.</p>
+          </li>
+          <li class="adv" data-reveal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V9l6-5 6 5v11M10 20v-6h4v6"/></svg>
+            <h3>Спокойная атмосфера</h3>
+            <p>Приглушённый свет, тишина и камерный зал.</p>
+          </li>
+          <li class="adv" data-reveal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>
+            <h3>Удобное бронирование</h3>
+            <p>Оставьте заявку онлайн, и мы подтвердим её отдельно.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. ФОРМА БРОНИРОВАНИЯ -->
+    <section class="section booking" id="booking" aria-labelledby="booking-title">
+      <div class="container booking__grid">
+        <div class="booking__intro" data-reveal>
+          <p class="eyebrow">Бронирование</p>
+          <h2 id="booking-title">Забронировать стол</h2>
+          <p>Заполните форму, и мы свяжемся с вами для подтверждения. Если вы выбрали блюда в меню, они появятся в поле пожеланий.</p>
+          <p class="note">Это демонстрационная форма: данные никуда не отправляются.</p>
+        </div>
+
+        <div class="booking__card" data-reveal>
+          <form id="booking-form" novalidate>
+            <div class="field">
+              <label for="name">Имя</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="Как к вам обращаться" aria-describedby="name-error" required>
+              <p class="error" id="name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" aria-describedby="phone-error" required>
+              <p class="error" id="phone-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="date">Дата</label>
+                <input type="date" id="date" name="date" aria-describedby="date-error" required>
+                <p class="error" id="date-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="time">Время</label>
+                <select id="time" name="time" aria-describedby="time-error" required>
+                  <option value="">Выберите</option>
+                </select>
+                <p class="error" id="time-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="guests">Количество гостей</label>
+              <div class="stepper">
+                <button type="button" id="guests-minus" aria-label="Уменьшить количество гостей">−</button>
+                <input type="number" id="guests" name="guests" min="1" max="12" value="2" inputmode="numeric" aria-describedby="guests-error" required>
+                <button type="button" id="guests-plus" aria-label="Увеличить количество гостей">+</button>
+              </div>
+              <p class="error" id="guests-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="comment">Пожелания <span class="optional">(необязательно)</span></label>
+              <textarea id="comment" name="comment" rows="3" maxlength="300" placeholder="Аллергии, повод, выбранные блюда"></textarea>
+            </div>
+
+            <div class="field field--check">
+              <input type="checkbox" id="consent" name="consent" aria-describedby="consent-error" required>
+              <label for="consent">Согласен(на) на обработку введённых данных для обработки заявки</label>
+              <p class="error" id="consent-error" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+          </form>
+
+          <div class="form-success" id="form-success" role="status" aria-live="polite" hidden tabindex="-1">
+            <h3>Заявка принята</h3>
+            <p id="success-text"></p>
+            <p class="note">Это демо-версия: подтверждения от ресторана не будет.</p>
+            <button type="button" class="btn btn--outline" id="new-booking">Новая заявка</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. КОНТАКТЫ -->
+    <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow">Контакты</p>
+          <h2 id="contacts-title">Как нас найти</h2>
+          <p class="section__lead">Реальные данные будут добавлены после запуска проекта.</p>
+        </header>
+
+        <ul class="contacts__grid">
+          <li class="contact" data-reveal>
+            <h3>Адрес</h3>
+            <p>Будет указан после запуска</p>
+          </li>
+          <li class="contact" data-reveal>
+            <h3>Часы работы</h3>
+            <p>Будут указаны после запуска</p>
+          </li>
+          <li class="contact" data-reveal>
+            <h3>Связь</h3>
+            <p>Телефон и e-mail будут указаны после запуска</p>
+          </li>
+        </ul>
+
+        <p class="contacts__cta" data-reveal><a class="btn btn--outline" href="#booking">Перейти к бронированию</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. ПОДВАЛ -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <a class="logo" href="#top" aria-label="ANTEIKU — наверх">ANTEIKU</a>
+      <nav aria-label="Навигация в подвале">
+        <ul class="footer__nav">
+          <li><a href="#concept">Концепция</a></li>
+          <li><a href="#dishes">Блюда</a></li>
+          <li><a href="#gallery">Галерея</a></li>
+          <li><a href="#booking">Бронирование</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="btn btn--small btn--outline" id="to-top">Наверх ↑</button>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> ANTEIKU. Демонстрационный сайт.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
