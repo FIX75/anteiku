@@ -554,3 +554,111 @@ html, body { overflow-x: clip; }
   .lightbox__prev { left: 1rem; }
   .lightbox__next { right: 1rem; }
 }
+/* =====================================================
+   МНОГОСТРАНИЧНОСТЬ: меню и «О ресторане»
+   ===================================================== */
+
+.section--alt { background: var(--graphite); }
+.dishes__more { margin-top: 2.5rem; text-align: center; }
+
+/* Заголовок внутренних страниц */
+.page-hero {
+  padding: calc(var(--header-h) + clamp(3rem, 8vw, 6rem)) 0 clamp(2.5rem, 6vw, 4.5rem);
+  background: radial-gradient(ellipse at 80% 0%, #2a2723, var(--black) 70%);
+  border-bottom: 1px solid var(--line);
+}
+.page-hero h1 {
+  font-size: clamp(2.1rem, 8vw, 4.5rem);
+  letter-spacing: 0.06em;
+  margin-bottom: 0.4em;
+}
+.page-hero p:last-child { max-width: 580px; margin: 0; color: var(--muted); }
+
+/* Меню */
+.menu-page { padding-bottom: 5rem; }
+.menu-cat { margin-bottom: clamp(2.5rem, 6vw, 4rem); }
+.menu-cat h2 {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  padding-bottom: 0.8rem;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--line);
+}
+.menu-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem 2rem;
+  align-items: start;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.menu-item h3 { margin: 0 0 0.35rem; }
+.menu-item p { margin: 0; max-width: 560px; color: var(--muted); font-size: 0.95rem; }
+.menu-item__side { display: flex; flex-direction: column; align-items: flex-end; gap: 0.8rem; }
+.price {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--beige);
+  white-space: nowrap;
+}
+.btn--small.is-added { background: var(--beige); border-color: var(--beige); color: var(--black); }
+
+/* Панель «Выбрано блюд» */
+.picked {
+  position: fixed; left: 50%; bottom: 1rem; z-index: 90;
+  transform: translateX(-50%);
+  width: min(560px, 100% - 2rem);
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 0.8rem 1rem;
+  background: var(--graphite-2);
+  border: 1px solid var(--beige);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+.picked p { margin: 0; font-size: 0.92rem; }
+
+/* О ресторане */
+.about-story { display: grid; gap: 3rem; align-items: center; }
+.about-story__media { aspect-ratio: 4 / 5; border-radius: var(--radius); }
+
+.principles { display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
+.principle {
+  padding: 1.75rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--black);
+}
+.principle__num {
+  display: block; margin-bottom: 0.8rem;
+  font-family: var(--font-serif); font-size: 1.6rem; color: var(--beige);
+}
+.principle p { margin: 0; color: var(--muted); }
+
+.steps { counter-reset: step; display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
+.steps li {
+  counter-increment: step;
+  padding: 1.5rem 0 0;
+  border-top: 1px solid var(--line);
+}
+.steps li::before {
+  content: counter(step, decimal-leading-zero);
+  display: block; margin-bottom: 0.6rem;
+  font-family: var(--font-serif); font-size: 1.4rem; color: var(--beige);
+}
+.steps p { margin: 0; color: var(--muted); }
+
+.about-cta { text-align: center; }
+.about-cta__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 1.5rem; }
+
+@media (min-width: 620px) {
+  .principles { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+}
+@media (min-width: 960px) {
+  .about-story { grid-template-columns: 1fr 1fr; gap: 5rem; }
+  .principles { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 599px) {
+  .menu-item { grid-template-columns: 1fr; }
+  .menu-item__side { flex-direction: row; align-items: center; justify-content: space-between; }
+  .about-cta__actions .btn { width: 100%; }
+}
