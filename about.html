@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О ресторане — ANTEIKU</title>
+  <meta name="description" content="О ресторане ANTEIKU: философия, принципы и то, как проходит вечер в демонстрационном японском ресторане.">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0c'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23d8c6a5' font-family='serif'%3EA%3C/text%3E%3C/svg%3E">
+  <script>
+    document.documentElement.classList.add('js');
+    window.addEventListener('error', function (e) {
+      if (e.target === window || (e.target && e.target.tagName === 'SCRIPT')) {
+        document.documentElement.classList.remove('js');
+      }
+    }, true);
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script data-cfasync="false" src="i18n.js" defer></script>
+  <script data-cfasync="false" src="script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="ANTEIKU — на главную">ANTEIKU</a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html#concept">Концепция</a></li>
+          <li><a href="menu.html">Меню</a></li>
+          <li><a href="about.html">О ресторане</a></li>
+          <li><a href="index.html#gallery">Галерея</a></li>
+          <li><a href="index.html#contacts">Контакты</a></li>
+        </ul>
+        <a class="btn btn--outline nav__cta" href="index.html#booking">Забронировать</a>
+      </nav>
+
+      <div class="header__tools">
+        <button class="lang" id="lang-toggle" type="button" lang="en" aria-label="Switch to English">EN</button>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">Знакомство</p>
+        <h1 id="page-title">О ресторане ANTEIKU</h1>
+        <p>ANTEIKU — демонстрационный проект японского ресторана. Здесь показано, как может выглядеть кухня, построенная на сезонности и спокойствии.</p>
+      </div>
+    </section>
+
+    <!-- Философия -->
+    <section class="section" aria-labelledby="story-title">
+      <div class="container about-story">
+        <div data-reveal>
+          <p class="eyebrow">Философия</p>
+          <h2 id="story-title">Пространство, в котором не спешат</h2>
+          <p>В основе концепции лежит идея паузы. Мы хотим, чтобы вечер в ресторане был спокойным: без лишних деталей, суеты и спешки.</p>
+          <p>Кухня опирается на сезонные продукты и простые техники. Вместо сложных сочетаний — чистый вкус, аккуратная подача и внимание к температуре и текстуре.</p>
+        </div>
+        <figure class="media about-story__media" data-reveal>
+          <img src="images/gallery-2.jpg" width="1000" height="1000" loading="lazy" alt="Работа повара у стойки">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Принципы -->
+    <section class="section section--alt" aria-labelledby="principles-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow">Принципы</p>
+          <h2 id="principles-title">Наши принципы</h2>
+        </header>
+        <ul class="principles">
+          <li class="principle" data-reveal>
+            <span class="principle__num" aria-hidden="true">01</span>
+            <h3>Сезонность</h3>
+            <p>Выбираем продукты по времени года и меняем меню вместе с ним.</p>
+          </li>
+          <li class="principle" data-reveal>
+            <span class="principle__num" aria-hidden="true">02</span>
+            <h3>Простота</h3>
+            <p>Не перегружаем блюда: каждый ингредиент должен быть на своём месте.</p>
+          </li>
+          <li class="principle" data-reveal>
+            <span class="principle__num" aria-hidden="true">03</span>
+            <h3>Точность</h3>
+            <p>Температура, нарезка и подача продуманы до мелочей.</p>
+          </li>
+          <li class="principle" data-reveal>
+            <span class="principle__num" aria-hidden="true">04</span>
+            <h3>Покой</h3>
+            <p>Негромкая атмосфера и достаточно места, чтобы поговорить.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Как проходит вечер -->
+    <section class="section" aria-labelledby="evening-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow">Ужин</p>
+          <h2 id="evening-title">Как проходит вечер</h2>
+        </header>
+        <ol class="steps">
+          <li data-reveal>
+            <h3>Встреча</h3>
+            <p>Вас проводят к столу и предлагают чай.</p>
+          </li>
+          <li data-reveal>
+            <h3>Ужин</h3>
+            <p>Блюда подаются постепенно, в удобном для вас темпе.</p>
+          </li>
+          <li data-reveal>
+            <h3>Завершение</h3>
+            <p>Десерт и чай — спокойный финал вечера.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Призыв к действию -->
+    <section class="section section--alt about-cta" aria-labelledby="cta-title">
+      <div class="container" data-reveal>
+        <h2 id="cta-title">Готовы выбрать блюда?</h2>
+        <div class="about-cta__actions">
+          <a class="btn btn--primary" href="menu.html">Смотреть меню</a>
+          <a class="btn btn--outline" href="index.html#booking">Забронировать стол</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <a class="logo" href="index.html" aria-label="ANTEIKU — на главную">ANTEIKU</a>
+      <nav aria-label="Навигация в подвале">
+        <ul class="footer__nav">
+          <li><a href="index.html#concept">Концепция</a></li>
+          <li><a href="menu.html">Меню</a></li>
+          <li><a href="about.html">О ресторане</a></li>
+          <li><a href="index.html#gallery">Галерея</a></li>
+          <li><a href="index.html#booking">Бронирование</a></li>
+          <li><a href="index.html#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="btn btn--small btn--outline" id="to-top">Наверх ↑</button>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> ANTEIKU. Демонстрационный сайт.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
