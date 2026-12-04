@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Меню — ANTEIKU</title>
+  <meta name="description" content="Меню японского ресторана ANTEIKU: суши, сашими, горячие блюда и десерты. Цены в демо-версии указаны условно.">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0c'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23d8c6a5' font-family='serif'%3EA%3C/text%3E%3C/svg%3E">
+  <script>
+    document.documentElement.classList.add('js');
+    window.addEventListener('error', function (e) {
+      if (e.target === window || (e.target && e.target.tagName === 'SCRIPT')) {
+        document.documentElement.classList.remove('js');
+      }
+    }, true);
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script data-cfasync="false" src="i18n.js" defer></script>
+  <script data-cfasync="false" src="script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="ANTEIKU — на главную">ANTEIKU</a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html#concept">Концепция</a></li>
+          <li><a href="menu.html">Меню</a></li>
+          <li><a href="about.html">О ресторане</a></li>
+          <li><a href="index.html#gallery">Галерея</a></li>
+          <li><a href="index.html#contacts">Контакты</a></li>
+        </ul>
+        <a class="btn btn--outline nav__cta" href="index.html#booking">Забронировать</a>
+      </nav>
+
+      <div class="header__tools">
+        <button class="lang" id="lang-toggle" type="button" lang="en" aria-label="Switch to English">EN</button>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="menu-page">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">Меню</p>
+        <h1 id="page-title">Меню ANTEIKU</h1>
+        <p>Сезонные блюда японской кухни. Состав может меняться в зависимости от поставки.</p>
+      </div>
+    </section>
+
+    <div class="section">
+      <div class="container">
+        <p class="note">Цены в демо-версии указаны условно: 1500 ₽ за позицию.</p>
+
+        <!-- Суши и сашими -->
+        <section class="menu-cat" aria-labelledby="cat-sushi">
+          <h2 id="cat-sushi">Суши и сашими</h2>
+          <ul>
+            <li class="menu-item" data-reveal>
+              <div>
+                <h3>Нигири-сет шефа</h3>
+                <p>Подборка нигири из свежей рыбы и морепродуктов дня. Состав зависит от поставки.</p>
+              </div>
+              <div class="menu-item__side">
+                <span class="price">1500&nbsp;₽</span>
+                <button type="button" class="btn btn--small" data-dish="Нигири-сет шефа" aria-pressed="false">Добавить в бронь</button>
+              </div>
+            </li>
+            <li class="menu-item" data-reveal>
+              <div>
+                <h3>Сашими сезона</h3>
+                <p>Тонкие ломтики рыбы с дайконом, васаби и соевым соусом. Чистый вкус без маскировки.</p>
+              </div>
+              <div class="menu-item__side">
+                <span class="price">1500&nbsp;₽</span>
+                <button type="button" class="btn btn--small" data-dish="Сашими сезона" aria-pressed="false">Добавить в бронь</button>
+              </div>
+            </li>
+            <li class="menu-item" data-reveal>
+              <div>
+                <h3>Хосомаки с огурцом</h3>
+                <p>Тонкий ролл с огурцом и кунжутом. Лёгкий и свежий вкус.</p>
+              </div>
+              <div class="menu-item__side">
+                <span class="price">1500&nbsp;₽</span>
+                <button type="button" class="btn btn--small" data-dish="Хосомаки с огурцом" aria-pressed="false">Добавить в бронь</button>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Горячее -->
+        <section class="menu-cat" aria-labelledby="cat-hot">
+          <h2 id="cat-hot">Горячее</h2>
+          <ul>
+            <li class="menu-item" data-reveal>
+              <div>
+                <h3>Темпура из креветок</h3>
+                <p>Лёгкое хрустящее кляр-тесто, сочные креветки и соус для макания.</p>
+              </div>
+              <div class="menu-item__side">
+                <span class="price">1500&nbsp;₽</span>
+                <button type="button" class="btn btn--small" data-dish="Темпура из креветок" aria-pressed="false">Добавить в бронь</button>
+              </div>
+            </li>
+            <li class="menu-item" data-reveal>
+              <div>
+                <h3>Рыба в мисо-глазури</h3>
+                <p>Маринад из мисо, мирина и саке даёт мягкую сладость и глубокий аромат.</p>
+              </div>
+              <div class="menu-item__side">
+                <span class="price">1500&nbsp;₽</span>
+                <button type="button" class="btn btn--small" data-dish="Рыба в мисо-глазури" aria-pressed="false">Добавить в бронь</button>
+              </div>
+            </li>
+            <li class="menu-item" data-reveal>
+              <div>
+                <h3>Удон с овощами</h3>
+                <p>Пшеничная лапша в лёгком бульоне с сезонными овощами.</p>
+              </div>
+              <div class="menu-item__side">
+                <span class="price">1500&nbsp;₽</span>
+                <button type="button" class="btn btn--small" data-dish="Удон с овощами" aria-pressed="false">Добавить в бронь</button>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Десерты -->
+        <section class="menu-cat" aria-labelledby="cat-dessert">
+          <h2 id="cat-dessert">Десерты</h2>
+          <ul>
+            <li class="menu-item" data-reveal>
+              <div>
+                <h3>Моти</h3>
+                <p>Нежное рисовое тесто с сезонной начинкой. Подаётся охлаждённым.</p>
+              </div>
+              <div class="menu-item__side">
+                <span class="price">1500&nbsp;₽</span>
+                <button type="button" class="btn btn--small" data-dish="Моти" aria-pressed="false">Добавить в бронь</button>
+              </div>
+            </li>
+            <li class="menu-item" data-reveal>
+              <div>
+                <h3>Десерт с матча</h3>
+                <p>Мягкая текстура и тонкая горчинка зелёного чая — спокойное завершение ужина.</p>
+              </div>
+              <div class="menu-item__side">
+                <span class="price">1500&nbsp;₽</span>
+                <button type="button" class="btn btn--small" data-dish="Десерт с матча" aria-pressed="false">Добавить в бронь</button>
+              </div>
+            </li>
+            <li class="menu-item" data-reveal>
+              <div>
+                <h3>Данго</h3>
+                <p>Рисовые шарики на шпажке с мягкой сладкой глазурью.</p>
+              </div>
+              <div class="menu-item__side">
+                <span class="price">1500&nbsp;₽</span>
+                <button type="button" class="btn btn--small" data-dish="Данго" aria-pressed="false">Добавить в бронь</button>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <!-- Панель выбранных блюд (появляется после нажатия «Добавить в бронь») -->
+    <div class="picked" id="picked" hidden>
+      <p id="picked-text" role="status" aria-live="polite"></p>
+      <a class="btn btn--primary btn--small" href="index.html#booking">Перейти к бронированию</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <a class="logo" href="index.html" aria-label="ANTEIKU — на главную">ANTEIKU</a>
+      <nav aria-label="Навигация в подвале">
+        <ul class="footer__nav">
+          <li><a href="index.html#concept">Концепция</a></li>
+          <li><a href="menu.html">Меню</a></li>
+          <li><a href="about.html">О ресторане</a></li>
+          <li><a href="index.html#gallery">Галерея</a></li>
+          <li><a href="index.html#booking">Бронирование</a></li>
+          <li><a href="index.html#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="btn btn--small btn--outline" id="to-top">Наверх ↑</button>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> ANTEIKU. Демонстрационный сайт.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
