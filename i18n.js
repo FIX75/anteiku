@@ -153,6 +153,67 @@
     "Связь": "Contact",
     "Телефон и e-mail будут указаны после запуска": "Phone and e-mail to be announced after launch",
     "Перейти к бронированию": "Go to booking",
+        /* ===== Новые страницы ===== */
+    "Всё меню": "Full menu",
+    "О ресторане": "About us",
+    "Смотреть меню": "View the menu",
+
+    /* Страница меню */
+    "Меню — ANTEIKU": "Menu — ANTEIKU",
+    "Меню японского ресторана ANTEIKU: суши, сашими, горячие блюда и десерты. Цены в демо-версии указаны условно.":
+      "ANTEIKU Japanese restaurant menu: sushi, sashimi, hot dishes and desserts. Prices in this demo are placeholders.",
+    "Меню ANTEIKU": "ANTEIKU menu",
+    "Сезонные блюда японской кухни. Состав может меняться в зависимости от поставки.":
+      "Seasonal Japanese dishes. The ingredients may change depending on the delivery.",
+    "Цены в демо-версии указаны условно: 1500 ₽ за позицию.":
+      "Prices in this demo are placeholders: 1500 ₽ per item.",
+    "Хосомаки с огурцом": "Cucumber hosomaki",
+    "Тонкий ролл с огурцом и кунжутом. Лёгкий и свежий вкус.":
+      "A thin roll with cucumber and sesame. Light and fresh.",
+    "Удон с овощами": "Udon with vegetables",
+    "Пшеничная лапша в лёгком бульоне с сезонными овощами.":
+      "Wheat noodles in a light broth with seasonal vegetables.",
+    "Данго": "Dango",
+    "Рисовые шарики на шпажке с мягкой сладкой глазурью.":
+      "Rice dumplings on a skewer with a soft sweet glaze.",
+
+    /* Страница «О ресторане» */
+    "О ресторане — ANTEIKU": "About — ANTEIKU",
+    "О ресторане ANTEIKU: философия, принципы и то, как проходит вечер в демонстрационном японском ресторане.":
+      "About ANTEIKU: the philosophy, the principles and how an evening goes at this demo Japanese restaurant.",
+    "Знакомство": "Introduction",
+    "О ресторане ANTEIKU": "About ANTEIKU",
+    "ANTEIKU — демонстрационный проект японского ресторана. Здесь показано, как может выглядеть кухня, построенная на сезонности и спокойствии.":
+      "ANTEIKU is a demo project of a Japanese restaurant. It shows how a kitchen built on seasonality and calm could look.",
+    "Философия": "Philosophy",
+    "Пространство, в котором не спешат": "A space where nobody hurries",
+    "В основе концепции лежит идея паузы. Мы хотим, чтобы вечер в ресторане был спокойным: без лишних деталей, суеты и спешки.":
+      "The concept is built on the idea of a pause. We want an evening at the restaurant to be calm: no unnecessary details, fuss or rush.",
+    "Кухня опирается на сезонные продукты и простые техники. Вместо сложных сочетаний — чистый вкус, аккуратная подача и внимание к температуре и текстуре.":
+      "The kitchen relies on seasonal ingredients and simple techniques. Instead of complex combinations: clean flavour, careful presentation and attention to temperature and texture.",
+    "Принципы": "Principles",
+    "Наши принципы": "Our principles",
+    "Сезонность": "Seasonality",
+    "Выбираем продукты по времени года и меняем меню вместе с ним.":
+      "We choose ingredients by the time of year and change the menu with it.",
+    "Простота": "Simplicity",
+    "Не перегружаем блюда: каждый ингредиент должен быть на своём месте.":
+      "We do not overload dishes: every ingredient must have its place.",
+    "Точность": "Precision",
+    "Температура, нарезка и подача продуманы до мелочей.":
+      "Temperature, cutting and presentation are thought through to the smallest detail.",
+    "Покой": "Calm",
+    "Негромкая атмосфера и достаточно места, чтобы поговорить.":
+      "A quiet atmosphere and enough space to talk.",
+    "Ужин": "Dinner",
+    "Как проходит вечер": "How the evening goes",
+    "Встреча": "Welcome",
+    "Вас проводят к столу и предлагают чай.": "You are shown to your table and offered tea.",
+    "Завершение": "Finale",
+    "Блюда подаются постепенно, в удобном для вас темпе.":
+      "Dishes are served gradually, at a pace that suits you.",
+    "Десерт и чай — спокойный финал вечера.": "Dessert and tea: a calm end to the evening.",
+    "Готовы выбрать блюда?": "Ready to choose your dishes?",
 
     /* Подвал */
     "Навигация в подвале": "Footer navigation",
@@ -180,6 +241,7 @@
     ru: {
       menuOpen: "Открыть меню",
       menuClose: "Закрыть меню",
+            picked: (n) => `Выбрано блюд: ${n}`,
       shown: (n) => `Показано блюд: ${n}`,
       wantTry: "Хочу попробовать: ",
       nameEmpty: "Укажите имя",
@@ -201,6 +263,7 @@
     en: {
       menuOpen: "Open menu",
       menuClose: "Close menu",
+            picked: (n) => `Dishes selected: ${n}`,
       shown: (n) => `Dishes shown: ${n}`,
       wantTry: "I would like to try: ",
       nameEmpty: "Enter your name",
